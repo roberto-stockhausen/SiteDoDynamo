@@ -8,7 +8,7 @@ h2 {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 h3{
-    font-size: 40px;
+    font-size: 30px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: white;
 }
@@ -18,12 +18,19 @@ p{
 }
 body {
     background-color: rgb(95, 180, 255);
+    background-image: url("Assets/Sapoora.png");
+    animation: Thongler 150s linear infinite;
     margin: 6px;
+}
+
+@keyframes Thongler {
+  from {background-position: top left;}
+  to {background-position: bottom right;}
 }
 
 #brasao {
     width: 120px;
-
+    height: 160px;
 }
 
 #Navbar {
@@ -41,10 +48,15 @@ body {
     text-align: center;
     justify-content: space-around;
     padding: 6px;
+    flex-wrap: wrap;
 }
 
 .noticia{
+
 background-color: rgb(12, 0, 187);
 padding: 12px;
 border: 4px solid rgb(0, 0, 0)
+}
+img{
+    height: 360px;
 }
